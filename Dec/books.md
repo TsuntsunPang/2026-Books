@@ -1,4 +1,4 @@
 # 唐玄宗---蒙曼( Dec 4th finished) seven hours
 # 两京十五日---马伯庸
 # 理想国--- 柏拉图
-# 趣说汉朝407---杨阳洋
+# 趣说汉朝407---杨阳洋(Dec 10th finished) four hours
