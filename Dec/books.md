@@ -4,6 +4,6 @@
 # 中国历代政治得失---钱穆(Dec 19th finished) four hours
 # 理想国--- 柏拉图
 # 大明最后的机会 南明
-# 主角--
+# 主角--陈彦
 # 趣说汉朝407---杨阳洋(Dec 10th finished) four hours
 # 大明最后的机会 南明
