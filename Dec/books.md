@@ -2,7 +2,8 @@
 # 两京十五日（上）---马伯庸 (Dec 13th finished) Six hours
 # 两京十五日（下）---马伯庸 (Dec 15th finished) five hours
 # 中国历代政治得失---钱穆(Dec 19th finished) four hours
-# 重生之旅--张夸夸(Dec 28th)
+# 重生之旅--张夸夸(Dec 31st finished)
+# 失眠自救手册---滑洋(Dec 31st finished)
 # 政治学---亚里士多德
 # 红楼梦
 # 理想国--- 柏拉图
